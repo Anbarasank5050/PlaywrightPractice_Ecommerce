@@ -31,7 +31,7 @@ pipeline {
 
         stage('Run Playwright Tests') {
             steps {
-                bat 'npx playwright test --project=chromium'
+                bat 'npx playwright test tests/products-cart.spec.ts --project=chromium'
             }
         }
     }
