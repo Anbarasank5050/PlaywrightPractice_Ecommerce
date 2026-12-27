@@ -18,10 +18,14 @@ test.describe('AutomationExercise Auth & Account Lifecycle Suite', () => {
     // });
 
     // Automatically freezes the browser if ANY test fails so you can scan elements!
-    test.afterEach(async ({ page }, testInfo) => {
-        if (testInfo.status !== testInfo.expectedStatus) {
-        await page.pause();
-    }})
+    // test.afterEach(async ({ page }, testInfo) => {
+    // if (
+    //     testInfo.status !== testInfo.expectedStatus &&
+    //     !process.env.CI
+    // ) {
+    //     await page.pause();
+    // }
+    // });
 
     test('TC_01 — New User Registration & Account Cleanup', async ({ authPage })=> {
         const user = createUniqueUser('tc01')
